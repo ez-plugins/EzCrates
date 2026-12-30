@@ -9,6 +9,14 @@ parent: Integrations
 Money rewards are paid through Vault, so any Vault economy works, including
 [EzEconomy](https://modrinth.com/plugin/ezeconomy).
 
+## Folia
+
+The original Vault plugin does not load on Folia. Install
+[VaultUnlocked](https://modrinth.com/plugin/vaultunlocked) instead, with an economy
+that supports Folia, such as EzEconomy. It also works on Paper.
+
+Tested on Folia 1.21.4 with VaultUnlocked 2.21.1 and EzEconomy 3.4.0.
+
 ## Setup
 
 1. Install Vault and your economy plugin.

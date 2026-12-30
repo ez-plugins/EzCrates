@@ -1,12 +1,7 @@
 # Listing metadata
 
-**Draft. Do not publish yet.** The descriptions are written from the version 1 plan, not from a finished plugin.
-
-Before publishing:
-
-- Check every feature line against the released JAR and delete what is not in it.
-- Add the supported Minecraft and Java versions, commands, permissions and license.
-- Add GitHub, documentation and issue links.
+Descriptions for version 1.0.0. Publish them once the 1.0.0 jar is released, so the
+download matches the text.
 
 Fields that live in each site's settings rather than in the description. Copy them across by hand.
 

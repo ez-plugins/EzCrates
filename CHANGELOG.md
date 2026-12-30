@@ -10,10 +10,14 @@ Release tags use the `v` prefix (e.g. `v1.0.0`).
 
 ## [Unreleased]
 
+## [1.0.0]
+
+The first release.
+
 ### Added
 
-- Support for Paper and Folia 1.21+ on Java 21+.
-
+- Support for Paper and Folia 1.21+ on Java 21+. Money rewards on Folia need
+  VaultUnlocked.
 - Crate blocks that open on right-click, with weighted item, command and money rewards.
 - Virtual and physical keys, with `/ezcrates give` and `giveall`.
 - Anti-dupe protection: every physical key has a unique ID that works once, and staff

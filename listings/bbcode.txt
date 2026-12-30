@@ -21,7 +21,7 @@ Set up weighted crates, hand out virtual or physical keys, and let players see t
 [*]Physical keys are recognised by hidden item data, so a renamed item is never a key
 [*]Instant opening or an opening animation
 [*]In-game crate editor and admin GUI, with reload
-[*]SQLite out of the box, MySQL optional
+[*]SQLite out of the box, MySQL optional (not yet tested against a live server)
 [*]PlaceholderAPI support
 [*]Opening log, so staff can check who received what
 [/LIST]
@@ -84,4 +84,15 @@ Right-click a crate as an admin to edit its rewards and appearance, move it or m
 [SIZE=5][B]Fair use[/B][/SIZE]
 EzCrates has no real-money store links. Mojang's [URL=https://www.minecraft.net/en-us/usage-guidelines]Usage Guidelines[/URL] require server content to suit all ages and name gambling as unsuitable, so think carefully before you sell keys.
 
-[CENTER][URL=https://discord.gg/yWP95XfmBS]Discord[/URL][/CENTER]
+[SIZE=5][B]Compatibility[/B][/SIZE]
+[LIST]
+[*]Paper or Folia 1.21+, Java 21+. Spigot and CraftBukkit are not supported.
+[*]Money rewards need Vault and an economy. On Folia, use [URL=https://modrinth.com/plugin/vaultunlocked]VaultUnlocked[/URL] as Vault.
+[*]PlaceholderAPI is optional.
+[/LIST]
+
+[SIZE=5][B]Commands and permissions[/B][/SIZE]
+Players have /ezcrates keys and /ezcrates claim. Admins create, edit and place crates and give keys with /ezcrates. See the [URL=https://ez-plugins.github.io/EzCrates/commands]commands[/URL] and [URL=https://ez-plugins.github.io/EzCrates/permissions]permissions[/URL].
+
+[CENTER][URL=https://ez-plugins.github.io/EzCrates/]Documentation[/URL] | [URL=https://github.com/ez-plugins/EzCrates]Source code[/URL] | [URL=https://github.com/ez-plugins/EzCrates/issues]Report an issue[/URL] | [URL=https://discord.gg/yWP95XfmBS]Discord[/URL]
+MIT License[/CENTER]

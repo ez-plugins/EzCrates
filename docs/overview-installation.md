@@ -13,7 +13,8 @@ nav_order: 2
 
 Optional integrations:
 
-- Vault with an economy such as EzEconomy, for money rewards
+- Vault with an economy such as EzEconomy, for money rewards. On Folia, use
+  [VaultUnlocked](https://modrinth.com/plugin/vaultunlocked) as Vault
 - PlaceholderAPI, for [placeholders](integrations/placeholderapi)
 
 ## Installation

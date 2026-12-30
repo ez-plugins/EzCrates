@@ -16,7 +16,7 @@
 - Physical keys are recognised by hidden item data, so a renamed item is never a key
 - Instant opening or an opening animation
 - In-game crate editor and admin GUI, with reload
-- SQLite out of the box, MySQL optional
+- SQLite out of the box, MySQL optional (not yet tested against a live server)
 - PlaceholderAPI support
 - Opening log, so staff can check who received what
 
@@ -94,4 +94,21 @@ Right-click a crate as an admin to edit its rewards and appearance, move it or m
 
 EzCrates has no real-money store links. Mojang's [Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) require server content to suit all ages and name gambling as unsuitable, so think carefully before you sell keys.
 
-[Discord](https://discord.gg/yWP95XfmBS)
+## Compatibility
+
+- Paper or Folia 1.21+, Java 21+. Spigot and CraftBukkit are not supported.
+- Money rewards need Vault and an economy. On Folia, use [VaultUnlocked](https://modrinth.com/plugin/vaultunlocked) as Vault.
+- PlaceholderAPI is optional.
+
+## Commands and permissions
+
+Players have `/ezcrates keys` and `/ezcrates claim`. Admins create, edit and place crates and give keys with `/ezcrates`. See the [commands](https://ez-plugins.github.io/EzCrates/commands) and [permissions](https://ez-plugins.github.io/EzCrates/permissions).
+
+## Links
+
+- [Documentation](https://ez-plugins.github.io/EzCrates/)
+- [Source code](https://github.com/ez-plugins/EzCrates)
+- [Report an issue](https://github.com/ez-plugins/EzCrates/issues)
+- [Discord](https://discord.gg/yWP95XfmBS)
+
+MIT License.

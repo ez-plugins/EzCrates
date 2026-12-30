@@ -7,8 +7,6 @@ EzCrates is a crate plugin for Paper and Folia. It is built so that a reward is 
 lost or given twice: the key is taken and the reward is recorded in one step, and
 anything that cannot be handed out waits in a claim queue.
 
-> Early development.
-
 ## Key Features
 
 - **In-game editor** — make a crate with `/ezcrates create <id>`, without editing files,
@@ -29,7 +27,8 @@ anything that cannot be handed out waits in a claim queue.
 - **Java:** 21+
 - **Server software:** Paper, Folia
 - **Plugin API baseline:** 1.21
-- **Optional:** Vault with an economy such as [EzEconomy](https://modrinth.com/plugin/ezeconomy), PlaceholderAPI
+- **Optional:** Vault with an economy such as [EzEconomy](https://modrinth.com/plugin/ezeconomy), PlaceholderAPI.
+  On Folia, use [VaultUnlocked](https://modrinth.com/plugin/vaultunlocked) as Vault.
 
 ## Installation
 

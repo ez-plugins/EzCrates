@@ -21,8 +21,7 @@ and anything that cannot be handed out waits in a claim queue.
 - **One YAML file per crate** — a broken file disables only that crate and keeps its keys.
 - **SQLite or MySQL** — database work runs off the main thread.
 
-> EzCrates is in early development. Left-click a crate to see its odds; right-click it
-> to open.
+> Left-click a crate to see its odds; right-click it to open.
 
 ---
 

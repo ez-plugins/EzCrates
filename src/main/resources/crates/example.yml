@@ -1,0 +1,27 @@
+# One file per crate; the file name is the crate id.
+# Place it in game: look at a block and run /ezcrates set example
+display-name: "<gold>Example Crate"
+key:
+  material: TRIPWIRE_HOOK
+  name: "<gold>Example Key"
+animation:          # optional; anything left out comes from config.yml
+  gui: roulette
+  particles: crown
+rewards:
+  diamonds:
+    weight: 60
+    type: item
+    items:
+      - material: DIAMOND
+        amount: 3
+  money:          # needs Vault and an economy such as EzEconomy
+    weight: 30
+    type: money
+    amount: 250
+  apple:
+    weight: 10
+    type: command
+    icon: GOLDEN_APPLE
+    name: "<yellow>Golden Apple"
+    commands:
+      - "minecraft:give %player% golden_apple 1"

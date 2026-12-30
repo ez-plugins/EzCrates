@@ -1,0 +1,87 @@
+[CENTER][SIZE=6][B]EzCrates - Minecraft Crate Plugin[/B][/SIZE]
+[SIZE=4][B]One key. One reward.[/B][/SIZE]
+
+A crate plugin for [B]Paper[/B] and [B]Folia[/B] servers, built to be careful with your players' keys and rewards.
+Set up weighted crates, hand out virtual or physical keys, and let players see the odds before they open.[/CENTER]
+
+[SIZE=5][B]Why EzCrates?[/B][/SIZE]
+[LIST]
+[*][B]One key, one reward.[/B] The key is taken and the reward is recorded in a single step, before the animation plays.
+[*][B]Rewards wait for the player.[/B] A crash, a disconnect or a full inventory puts the reward in a claim queue.
+[*][B]Odds in plain sight.[/B] The preview menu shows each player the chance of every reward.
+[*][B]No YAML required.[/B] Create and edit crates in game, or edit the YAML files if you prefer.
+[/LIST]
+
+[SIZE=5][B]Features[/B][/SIZE]
+[LIST]
+[*]Placed crate blocks with a preview menu
+[*]Floating displays with the crate name and reward count
+[*]Weighted rewards: items, commands and [URL=https://modrinth.com/plugin/ezeconomy]EzEconomy[/URL] money
+[*]Virtual and physical keys, with give and give-all
+[*]Physical keys are recognised by hidden item data, so a renamed item is never a key
+[*]Instant opening or an opening animation
+[*]In-game crate editor and admin GUI, with reload
+[*]SQLite out of the box, MySQL optional
+[*]PlaceholderAPI support
+[*]Opening log, so staff can check who received what
+[/LIST]
+
+[SIZE=5][B]Admin GUI[/B][/SIZE]
+Right-click a crate as an admin to edit its rewards and appearance, move it or manage your crates.
+
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/editor/admin-gui.gif[/IMG]
+
+[SIZE=5][B]Opening animations[/B][/SIZE]
+[B]Roulette menu[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/roulette.gif[/IMG]
+
+[B]Shuffle menu[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/shuffle.gif[/IMG]
+
+[B]Reels menu[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/reels.gif[/IMG]
+
+[B]Helix[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/helix.gif[/IMG]
+
+[B]Vortex[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/vortex.gif[/IMG]
+
+[B]Fountain[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/fountain.gif[/IMG]
+
+[B]Nova[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/nova.gif[/IMG]
+
+[B]Shockwave[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/shockwave.gif[/IMG]
+
+[B]Atom[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/atom.gif[/IMG]
+
+[B]Beacon[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/beacon.gif[/IMG]
+
+[B]Meteor[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/meteor.gif[/IMG]
+
+[B]Cube[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/cube.gif[/IMG]
+
+[B]Star[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/star.gif[/IMG]
+
+[B]Crown[/B]
+[IMG]https://raw.githubusercontent.com/ez-plugins/EzCrates/main/docs/assets/animations/crown.gif[/IMG]
+
+[SIZE=5][B]Getting started[/B][/SIZE]
+[LIST=1]
+[*]Put the EzCrates JAR in your server's plugins/ folder and restart.
+[*]Create a crate and add its rewards in the editor.
+[*]Place the crate block and give your players a key.
+[/LIST]
+
+[SIZE=5][B]Fair use[/B][/SIZE]
+EzCrates has no real-money store links. Mojang's [URL=https://www.minecraft.net/en-us/usage-guidelines]Usage Guidelines[/URL] require server content to suit all ages and name gambling as unsuitable, so think carefully before you sell keys.
+
+[CENTER][URL=https://discord.gg/yWP95XfmBS]Discord[/URL][/CENTER]

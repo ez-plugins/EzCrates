@@ -1,0 +1,37 @@
+# Do not link crates or keys to real-money store purchases: Mojang's Usage Guidelines
+# name gambling as unsuitable for servers.
+storage:
+  type: sqlite   # sqlite or mysql (restart required)
+  mysql:
+    host: localhost
+    port: 3306
+    database: minecraft
+    username: root
+    password: ''
+
+economy:
+  # Currency for money rewards. Leave empty for the economy's default currency.
+  # A named currency needs EzEconomy with multi-currency enabled; use its id, such as gem.
+  currency: ""
+
+# What opens the admin hub on a crate block, for players with ezcrates.admin:
+# right-click (sneak to open the crate instead), sneak-right-click, or "off".
+editor:
+  open-on: right-click
+
+# Floating text above crate blocks. A crate file may override any of these in its own "hologram" section.
+# <crate> is the crate's name and <rewards> its number of rewards. PlaceholderAPI placeholders work too.
+hologram:
+  enabled: true
+  height: 1.3       # blocks above the bottom of the crate block (0-10)
+  lines:
+    - "<bold><crate></bold>"
+    - "<white><rewards></white> <gray>rewards to win"
+    - "<yellow>Right-click</yellow> <gray>to open"
+
+# Defaults for every crate; a crate file may override any of these in its own "animation" section.
+animation:
+  gui: roulette     # roulette, shuffle, reels or none
+  particles: helix  # helix, vortex, fountain, nova, shockwave, atom, beacon, meteor, cube,
+                    # star, crown, random or none
+  duration: 100     # how long the menu spins, in ticks (20-200)

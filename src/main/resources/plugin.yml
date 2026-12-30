@@ -1,0 +1,26 @@
+name: EzCrates
+version: ${project.version}
+main: com.skyblockexp.ezcrates.bukkit.EzCratesPlugin
+api-version: '1.21'
+folia-supported: true
+softdepend: [Vault, EzEconomy, PlaceholderAPI]
+author: EzPlugins
+libraries:
+  - org.xerial:sqlite-jdbc:3.46.1.3
+  - com.mysql:mysql-connector-j:9.7.0
+commands:
+  ezcrates:
+    description: Claim rewards, check keys and manage crates.
+    usage: /ezcrates <claim|keys|create|edit|give|giveall|set|remove|preview|reload|log|stuck|retry|resolve>
+    aliases: [crates]
+permissions:
+  ezcrates.use:
+    default: true
+  ezcrates.admin:
+    default: op
+  ezcrates.editor.commands:
+    description: Add, change and copy command rewards in the editor. They run as the console.
+    default: op
+  ezcrates.notify.dupe:
+    description: Be told about copied, used or unknown physical keys.
+    default: op
